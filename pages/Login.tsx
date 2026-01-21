@@ -12,7 +12,7 @@ export default function Login() {
     e.preventDefault();
     setLoading(true);
 
-    // Simulate API Call
+    // Simulate API Calldds
     setTimeout(() => {
       localStorage.setItem('sc_session', JSON.stringify({ email, timestamp: Date.now() }));
       setLoading(false);
